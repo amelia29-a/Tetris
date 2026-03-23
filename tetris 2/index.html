@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Retro Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ── NAME ENTRY POPUP ── -->
+    <div id="nameOverlay">
+        <div id="nameModal">
+            <h2>ENTER YOUR NAME</h2>
+            <input type="text" id="playerName" placeholder="Your name..." maxlength="12" autocomplete="off">
+            <button id="startBtn">START GAME</button>
+        </div>
+    </div>
+
+    <!-- ── LEADERBOARD POPUP ── -->
+    <div id="leaderboardOverlay">
+        <div id="leaderboardModal">
+            <h2>LEADERBOARD</h2>
+            <ol id="leaderboardList"></ol>
+            <button id="closeLeaderboardBtn">CLOSE</button>
+        </div>
+    </div>
+
+    <!-- ── CABINET ── -->
+    <div class="cabinet">
+
+        <img src="tetris-logo.png.png" class="logo">
+
+        <div class="game-container">
+
+            <!-- LEFT PANEL -->
+            <div class="panel left">
+                <h2>Score</h2>
+                <div id="score">0</div>
+
+                <h2>Level</h2>
+                <div id="level">1</div>
+
+                <h2>Lines</h2>
+                <div id="lines">0</div>
+
+                <div class="preview-box">
+                    <h2>Hold</h2>
+                    <canvas id="hold" width="80" height="80"></canvas>
+                </div>
+
+                <div class="game-buttons">
+                    <button id="restartBtn">START</button>
+                    <button id="pauseBtn">PAUSE</button>
+                </div>
+            </div>
+
+            <!-- CENTRE -->
+            <div class="center-area">
+                <canvas id="tetris" width="240" height="400"></canvas>
+                <div id="pauseOverlay">PAUSED</div>
+                <div id="gameOver">
+                    <div class="gameover-text">GAME OVER</div>
+                    <div class="gameover-name" id="gameOverName"></div>
+                    <div class="gameover-score" id="gameOverScore"></div>
+                    <div class="retry-text">PRESS START TO PLAY AGAIN</div>
+                </div>
+            </div>
+
+            <!-- RIGHT PANEL -->
+            <div class="panel right">
+                <div class="preview-box">
+                    <h2>Next</h2>
+                    <canvas id="next" width="80" height="80"></canvas>
+                </div>
+
+                <div class="controls-box">
+                    <h2>Controls</h2>
+                    <p>⬅ ➡ &nbsp;Move</p>
+                    <p>↑ &nbsp;&nbsp;&nbsp;Rotate</p>
+                    <p>⬇ &nbsp;&nbsp;&nbsp;Soft drop</p>
+                    <p>SPC &nbsp;Hard drop</p>
+                    <p>C &nbsp;&nbsp;&nbsp;Hold</p>
+                    <p>P &nbsp;&nbsp;&nbsp;Pause</p>
+                </div>
+
+                <div class="game-buttons">
+                    <button id="leaderboardBtn">SCORES</button>
+                </div>
+            </div>
+
+        </div><!-- /game-container -->
+
+    </div><!-- /cabinet -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
